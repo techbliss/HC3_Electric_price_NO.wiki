@@ -37,9 +37,10 @@ Settings --> General --> Variables
 Under Settings --> General --> Scenes -->Add Scene da lager vi en Block scene.(velg others og default romm hvis det ikke passer på ditt setup)
 <br>
 
-I høyre side trykker du under Panel Global deretter drar Variables over i IF anything of this is true.
+I høyre side trykker du under Panel Global deretter drar Variables over i "IF anything of this is true."
 <br>
-Der vælger du LowPrice eller Highprice alt etter hva man vil, i dette tilfelle vil jeg sende en mail til meg selv når prisen er høy.
+Der vælger du LowPrice eller Highprice alt etter hva man vil, i dette tilfelle vil jeg sende en mail til meg selv når prisen er høy.<br />
+Og hver gang prisen er høyest sender den en mail.
 <br>
 Trykk save og sikre at Scene er slått på , man kan teste ved at trykke på trekanten
 
