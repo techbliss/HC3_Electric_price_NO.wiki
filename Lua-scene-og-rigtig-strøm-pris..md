@@ -8,11 +8,6 @@ Dagens priser lager Globale varibler og Event som man kan bruke til forskellige 
 Variabler finner du under 
 <br>
 Settings --> General --> Variables
-<br>
-<br>
-Events finner du under 
-<br>
-Settings --> General --> Variables
 
 
 ![image](https://github.com/techbliss/HC3_Electric_price_NO/assets/3592375/514ed910-0107-4f08-b52b-f20cfab931e4)
@@ -31,4 +26,12 @@ Strompris = Strømprisen nu(skifter time for time)
 ![image](https://github.com/techbliss/HC3_Electric_price_NO/assets/3592375/a46e816d-f834-4529-9ea3-c64748dadd51)
 <br>
 <br>
+Events finner du under 
+<br>
+Settings --> General --> Variables
+
+![image](https://github.com/techbliss/HC3_Electric_price_NO/assets/3592375/159e67df-050e-4cff-bc0e-564b5e43d97c)
+<br>
+<br>
+### Lage Lua scene til å tenne eller slukke greier eller andet som Switches lys etc.
 
