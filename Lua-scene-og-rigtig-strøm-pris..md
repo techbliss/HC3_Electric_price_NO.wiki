@@ -1,4 +1,4 @@
-# Lage En Lua scene fra Dagens pris app og få rigitg live strømpris 
+## Lage En Lua scene fra Dagens pris app og få rigitg live strømpris 
 <br>
 <br>
 Dagens priser lager Globale varibler og Event som man kan bruke til forskellige ting<br />såsom så lade bilen den billigste time eller skru ned lyset den dyreste time på døgnet.
