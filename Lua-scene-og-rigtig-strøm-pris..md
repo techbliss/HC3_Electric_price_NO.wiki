@@ -34,4 +34,11 @@ Settings --> General --> Variables
 <br>
 <br>
 ### Lage Lua scene til å tenne eller slukke greier eller andet som Switches lys etc.
+Under Settings --> General --> Scenes -->Add Scene da lager vi en Block scene.
+<br>
+I høyre side trykker du under Panel Global deretter drar Variables over i IF anything of this is true.
+<br>
+Der vælger du LowPrice
 
+
+![image](https://github.com/techbliss/HC3_Electric_price_NO/assets/3592375/9588ce06-3f81-42a5-b889-ad6ad4b0e5a6)
