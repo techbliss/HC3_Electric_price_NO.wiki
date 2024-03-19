@@ -41,6 +41,14 @@ I høyre side trykker du under Panel Global deretter drar Variables over i IF an
 <br>
 Der vælger du LowPrice eller Highprice alt etter hva man vil, i dette tilfelle vil jeg sende en mail til meg selv når prisen er høy.
 <br>
-Trykk save og sikre at Scene er slått på , man kan tetse ved at trykke på trekanten
+Trykk save og sikre at Scene er slått på , man kan teste ved at trykke på trekanten
 
 ![image](https://github.com/techbliss/HC3_Electric_price_NO/assets/3592375/9588ce06-3f81-42a5-b889-ad6ad4b0e5a6)
+<br>
+<br>
+### rigtig strøm pris
+Nu skal vi ha rigtig live priser så alt av utstyr og forbruk blir kalkulert rigtig.
+<br>
+<br>
+Under Settings --> General --> Scenes -->Add Scene da lager vi en lua scene.
+
